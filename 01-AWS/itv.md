@@ -6,3 +6,4 @@
 
 - Troubleshooting DNS, Lambda timeout, S3 permission (403 thường gặp nhất)
 
+- Câu chuyện dạng STAR (situation - task - action - result) về xử lý incident/outage, tối ưu chi phí, migrate hệ thống
